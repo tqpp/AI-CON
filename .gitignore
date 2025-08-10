@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Generated output (保护生成的软著申请材料)
+output_docs/*.txt
+output_docs/*.md
+output_sourcecode/
+process_docs/框架设计文档.md
+process_docs/页面清单.md
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# User-specific configuration (保留模板，忽略用户填写的内容)
+requires_docs/需求文档.md
+requires_docs/技术栈说明文档.md
+requires_docs/UI设计规范.md
+
+# Backup files
+*.bak
+*.backup
